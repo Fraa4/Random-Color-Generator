@@ -6,11 +6,12 @@
 		"mac": "2.2081",
 		"ios": "2.2081"
 	},
+	"links": {"source": "https://github.com/Fraa4/Random-Color-Generator"},
 	"id": "fra4.random-color-generator",
 	"name": "Random Color Generator",
 	"version": "v1.0.0",
 	"developer": "Fra4",
-	"description": "idea by xSlendy",
+	"description": "Simple mod to randomize the colors in the editor",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
